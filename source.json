@@ -1,0 +1,41 @@
+{
+  "name": "Schriftwerk-Updates",
+  "identifier": "de.schriftwerk.updates",
+  "sourceURL": "https://raw.githubusercontent.com/Schriftwerk-App/Schriftwerk-Updates/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Schriftwerk-App/Schriftwerk-Updates/main/icon.png",
+  "website": "https://github.com/Schriftwerk-App/Schriftwerk-Updates",
+  "apps": [
+    {
+      "name": "Schriftwerk",
+      "bundleIdentifier": "de.schriftwerk.app",
+      "developerName": "Schriftwerk",
+      "subtitle": "Handschrift, Dokumente und lokale Transkription",
+      "localizedDescription": "Schriftwerk für iPhone und iPad. Bestehendes Schriftwerk-Konto erforderlich.",
+      "iconURL": "https://raw.githubusercontent.com/Schriftwerk-App/Schriftwerk-Updates/main/icon.png",
+      "tintColor": "3479E8",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "5",
+          "date": "2026-12-13T23:32:01Z",
+          "localizedDescription": "KI als eigener Arbeitsbereich mit bestehender Tab-Navigation und zweispaltigem iPad-Layout.\nAutomatische Sprachwahl pro kurzem Audioabschnitt (Deutsch, Englisch, Spanisch und weitere Sprachen), mehrsprachige Whisper-Modelle und ausdrücklicher Transkriptionsmodus statt Übersetzung.\nGespeicherte Audiodateien können mit ausgewählter Sprache erneut transkribiert werden.\nKompaktere Einstellungen und lokale Sicherungen ohne Browser-Speicherquote.\nSoftwareupdate mit Versionsprüfung, Versionshinweisen und Appquelle für SideStore und LiveContainer.\nDatenschutzprüfung im Build; öffentliche Updatequelle separat konfigurierbar.",
+          "downloadURL": "https://github.com/Schriftwerk-App/Schriftwerk-Updates/releases/download/v1.3.1/Schriftwerk.ipa",
+          "size": 9429139,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Schriftwerk nimmt mit deiner Zustimmung Audio für die lokale Transkription auf."
+        }
+      },
+      "version": "1.3.1",
+      "versionDate": "2026-12-13T23:32:01Z",
+      "versionDescription": "KI als eigener Arbeitsbereich mit bestehender Tab-Navigation und zweispaltigem iPad-Layout.\nAutomatische Sprachwahl pro kurzem Audioabschnitt (Deutsch, Englisch, Spanisch und weitere Sprachen), mehrsprachige Whisper-Modelle und ausdrücklicher Transkriptionsmodus statt Übersetzung.\nGespeicherte Audiodateien können mit ausgewählter Sprache erneut transkribiert werden.\nKompaktere Einstellungen und lokale Sicherungen ohne Browser-Speicherquote.\nSoftwareupdate mit Versionsprüfung, Versionshinweisen und Appquelle für SideStore und LiveContainer.\nDatenschutzprüfung im Build; öffentliche Updatequelle separat konfigurierbar.",
+      "downloadURL": "https://github.com/Schriftwerk-App/Schriftwerk-Updates/releases/download/v1.3.1/Schriftwerk.ipa",
+      "size": 9429139
+    }
+  ],
+  "news": []
+}
