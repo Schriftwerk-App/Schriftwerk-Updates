@@ -15,6 +15,15 @@
       "tintColor": "3479E8",
       "versions": [
         {
+          "version": "1.4.2",
+          "buildVersion": "8",
+          "date": "2026-12-14T00:55:09Z",
+          "localizedDescription": "Schwebende, dezente Aufnahmeleiste ohne feststehenden schwarzen Balken. Mikrofonpegel mit separat gezeichneter, interpolierter Wellenform.\nNative KI-Karten, Schalter und Aktionen mit den Originalfarben und Farbverläufen der Webseite.\nAnimierter Original-Hintergrund auch im KI-Tab; die Einstellung „Bewegung reduzieren“ wird respektiert.\nKleinere Live-Prüfbatches, verständlicherer Prüfstatus und erweiterter Filter für Stille-Markierungen.\nMein Heft: bestehende Text- und Bildvorschau, zusätzlich lokale PDF-Vorschau bis 10 MB.\nBestehende App-ID, lokale Daten, Bot-Workflow und Updatequelle bleiben erhalten.\nDateivorschau in Mein Heft überarbeitet: separates Seitenfenster, das bei Cloud-Listenaktualisierungen offen bleibt; Texte und Bilder direkt, PDFs und bei Bedarf Bilder über die iPad-Systemvorschau (bis 10 MB). Eindeutige Dateizuordnung und separate Exportfunktion.",
+          "downloadURL": "https://github.com/Schriftwerk-App/Schriftwerk-Updates/releases/download/v1.4.2/Schriftwerk.ipa",
+          "size": 9549813,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "6",
           "date": "2026-12-14T00:05:44Z",
@@ -39,11 +48,11 @@
           "NSMicrophoneUsageDescription": "Schriftwerk nimmt mit deiner Zustimmung Audio für die lokale Transkription auf."
         }
       },
-      "version": "1.4.0",
-      "versionDate": "2026-12-14T00:05:44Z",
-      "versionDescription": "Modernere KI-Oberfläche mit kompakten Modellkarten, lesbaren Texten und Bedienelementen im Schriftwerk-Stil.\nNeue schwebende Aufnahmeleiste mit Mikrofonpegel, Timer, Pause, Fortsetzen und Stopp.\nLive-Prüfung neuer Textabschnitte; Whisper hat Vorrang. Eindeutige hinterlegte Fehler werden korrigiert, weitere Korrekturvorschläge bleiben überprüfbar.\nMehrsprachige Erkennung mit längeren Abschnitten und möglichst ruhigen Schnittstellen, Filter für Stille-Markierungen und nahezu stumme Audioabschnitte.\nEingabemodus in Einstellungen ohne überlappende Steuerelemente.\nMein Heft: lokale Text- und Bildvorschau, separate Exportfunktion und Dateisuche.\nBestehende App-ID, lokale Daten und automatische Updatequelle bleiben erhalten.",
-      "downloadURL": "https://github.com/Schriftwerk-App/Schriftwerk-Updates/releases/download/v1.4.0/Schriftwerk.ipa",
-      "size": 9486115
+      "version": "1.4.2",
+      "versionDate": "2026-12-14T00:55:09Z",
+      "versionDescription": "Schwebende, dezente Aufnahmeleiste ohne feststehenden schwarzen Balken. Mikrofonpegel mit separat gezeichneter, interpolierter Wellenform.\nNative KI-Karten, Schalter und Aktionen mit den Originalfarben und Farbverläufen der Webseite.\nAnimierter Original-Hintergrund auch im KI-Tab; die Einstellung „Bewegung reduzieren“ wird respektiert.\nKleinere Live-Prüfbatches, verständlicherer Prüfstatus und erweiterter Filter für Stille-Markierungen.\nMein Heft: bestehende Text- und Bildvorschau, zusätzlich lokale PDF-Vorschau bis 10 MB.\nBestehende App-ID, lokale Daten, Bot-Workflow und Updatequelle bleiben erhalten.\nDateivorschau in Mein Heft überarbeitet: separates Seitenfenster, das bei Cloud-Listenaktualisierungen offen bleibt; Texte und Bilder direkt, PDFs und bei Bedarf Bilder über die iPad-Systemvorschau (bis 10 MB). Eindeutige Dateizuordnung und separate Exportfunktion.",
+      "downloadURL": "https://github.com/Schriftwerk-App/Schriftwerk-Updates/releases/download/v1.4.2/Schriftwerk.ipa",
+      "size": 9549813
     }
   ],
   "news": []
